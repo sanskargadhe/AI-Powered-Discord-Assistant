@@ -39,7 +39,6 @@ AI-Powered-Discord-Assistant/
 ├── bot.py
 ├── requirements.txt
 ├── .env
-├── .env.example
 ├── .gitignore
 ├── README.md
 │
